@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destek – Power Boxing</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0f0f0f;
+      color: #e0e0e0;
+      line-height: 1.7;
+    }
+    header {
+      background: #1a1a1a;
+      border-bottom: 1px solid #2a2a2a;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    header h1 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+    }
+    header span {
+      font-size: 13px;
+      color: #888;
+    }
+    .badge {
+      background: #e53935;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 20px;
+      letter-spacing: 0.5px;
+    }
+    main {
+      max-width: 680px;
+      margin: 48px auto;
+      padding: 0 24px 80px;
+    }
+    h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: #888;
+      font-size: 14px;
+      margin-bottom: 40px;
+    }
+    .card {
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .card h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card h3 .icon {
+      font-size: 18px;
+    }
+    .card p {
+      font-size: 14px;
+      color: #aaa;
+    }
+    .card a {
+      color: #ef5350;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .card a:hover { text-decoration: underline; }
+    .faq-item {
+      border-bottom: 1px solid #2a2a2a;
+      padding: 16px 0;
+    }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-item strong {
+      display: block;
+      font-size: 14px;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+    .faq-item p {
+      font-size: 13px;
+      color: #999;
+    }
+    .section-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: #555;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin: 36px 0 12px;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #444;
+      padding: 32px 24px;
+      border-top: 1px solid #1e1e1e;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Power Boxing <span class="badge">Destek</span></h1>
+      <span>Yardım Merkezi</span>
+    </div>
+  </header>
+
+  <main>
+    <h2>Nasıl yardımcı olabiliriz?</h2>
+    <p class="subtitle">Sorularınız için bize ulaşın ya da sık sorulan sorulara göz atın.</p>
+
+    <div class="section-title">İletişim</div>
+
+    <div class="card">
+      <h3><span class="icon">✉️</span> E-posta Desteği</h3>
+      <p>Sorularınız için bize yazın, en kısa sürede geri döneceğiz.<br />
+        <a href="mailto:destek@powerboxing.com">destek@powerboxing.com</a>
+      </p>
+    </div>
+
+    <div class="card">
+      <h3><span class="icon">🕐</span> Destek Saatleri</h3>
+      <p>Hafta içi 09:00 – 18:00 arasında yanıt veriyoruz.<br />
+        Hafta sonu taleplerine en geç Pazartesi sabahı dönüş yapılır.</p>
+    </div>
+
+    <div class="section-title">Sık Sorulan Sorular</div>
+
+    <div class="card">
+      <div class="faq-item">
+        <strong>Ders rezervasyonu nasıl yapılır?</strong>
+        <p>Ana sayfadan "Rezervasyon" bölümüne girerek uygun gün ve saati seçip talep oluşturabilirsiniz. Koçunuz onayladıktan sonra bildirim alırsınız.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Paketim kaç seans kaldı, nasıl görürüm?</strong>
+        <p>Ana sayfadaki aktif paket kartında kalan seans sayınızı ve kullanım detaylarını görebilirsiniz.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Dersi iptal etmek istiyorum, ne yapmalıyım?</strong>
+        <p>Takvim ekranında ilgili dersi seçip iptal talebinde bulunabilirsiniz. İptal politikası için salon yönetimiyle iletişime geçin.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Profil fotoğrafımı nasıl değiştiririm?</strong>
+        <p>Profil ekranında fotoğrafınıza dokunarak galeri veya kameradan yeni bir fotoğraf yükleyebilirsiniz.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Bildirimler gelmiyor, ne yapmalıyım?</strong>
+        <p>iPhone Ayarlar → Power Boxing → Bildirimler bölümünden bildirimlerin açık olduğunu kontrol edin.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Power Boxing. Tüm hakları saklıdır.
+  </footer>
+</body>
+</html>
